@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplikasi To-Do List</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>CATAT TUGASMU!</h1>
+      </header>
+
+      <div class="stats-grid">
+        <div class="grid-item">
+          <h2>Total Tugas</h2>
+          <h4 id="total-tasks">0</h4>
+        </div>
+        <div class="grid-item">
+          <h2>Tugas Selesai</h2>
+          <h4 id="completed-tasks">0</h4>
+        </div>
+        <div class="grid-item">
+          <h2>Belum Selesai</h2>
+          <h4 id="pending-tasks">0</h4>
+        </div>
+      </div>
+
+      <form id="todo-form">
+        <div class="form-input">
+          <input
+            type="text"
+            id="todo-input"
+            placeholder="Tulis tugas baru..."
+            autocomplete="off"
+          />
+          <input type="date" id="date-input" />
+        </div>
+        <button type="submit" class="add-btn">Tambah</button>
+      </form>
+
+      <div class="controls-container">
+        <div class="search-container">
+          <input type="text" id="search-input" placeholder="Cari tugas..." />
+          <button id="search-btn">Cari</button>
+        </div>
+        <div class="filter-dropdown">
+          <button id="filter-toggle-btn" class="filter-btn">
+            <span id="current-filter-text">Semua</span> &#9662;
+          </button>
+          <div id="filter-options" class="dropdown-content">
+            <a href="#" class="filter-option active" data-filter="all">Semua</a>
+            <a href="#" class="filter-option" data-filter="pending"
+              >Belum Selesai</a
+            >
+            <a href="#" class="filter-option" data-filter="completed"
+              >Selesai</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <ul id="todo-list"></ul>
+    </div>
+  </body>
+</html>
